@@ -1,0 +1,18 @@
+{
+    "classification_pasal": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_score_macro": 1.0
+    },
+    "regression_tuntutan_months": {
+        "mae": 4.865,
+        "mse": 43.1938,
+        "rmse": 6.5722
+    },
+    "regression_hukuman_months": {
+        "mae": 4.9625,
+        "mse": 33.6461,
+        "rmse": 5.8005
+    }
+}

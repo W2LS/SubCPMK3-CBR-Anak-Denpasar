@@ -1,0 +1,5 @@
+metric,value
+accuracy,1.0
+precision_macro,1.0
+recall_macro,1.0
+f1_score_macro,1.0

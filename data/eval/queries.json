@@ -1,0 +1,26 @@
+[
+    {
+        "query_id": "Q1",
+        "query_text": "Anak melakukan tindakan pencurian sepeda motor Suzuki Satria secara bersama-sama di depan tempat bilyar Agung Billiard Center di Jalan Gunung Agung Denpasar pada malam hari dengan cara menuntun dan mendorong sepeda motor tersebut tanpa seijin pemiliknya untuk digunakan balapan liar.",
+        "category": "Pencurian (Pasal 363 KUHP)",
+        "ground_truth_case_id": "case_2"
+    },
+    {
+        "query_id": "Q2",
+        "query_text": "Kekerasan secara bersama-sama oleh sekelompok anak terhadap korban di depan toko Circle-K Jalan Ahmad Yani Denpasar dengan memukul korban menggunakan pipa besi dan kayu hingga mengakibatkan luka robek di kepala dan patah tulang tengkorak.",
+        "category": "Kekerasan/Pengeroyokan (Pasal 170 KUHP)",
+        "ground_truth_case_id": "case_9"
+    },
+    {
+        "query_id": "Q3",
+        "query_text": "Kasus pencabulan terhadap anak di bawah umur yang dilakukan secara berlanjut di lingkungan yayasan panti asuhan dengan cara memaksa dan membujuk korban untuk melakukan perbuatan cabul di bawah ancaman kekerasan.",
+        "category": "Pencabulan Anak (Pasal 82 UU Perlindungan Anak)",
+        "ground_truth_case_id": "case_1"
+    },
+    {
+        "query_id": "Q4",
+        "query_text": "Persetubuhan terhadap anak perempuan di bawah umur yang dilakukan dengan tipu muslihat dan janji manis akan bertanggung jawab dan menikahi korban sehingga korban bersedia disetubuhi hingga hamil.",
+        "category": "Persetubuhan Anak (Pasal 81 UU Perlindungan Anak)",
+        "ground_truth_case_id": "case_10"
+    }
+]
